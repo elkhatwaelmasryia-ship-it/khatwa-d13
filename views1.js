@@ -268,7 +268,7 @@ VIEWS.course = function (r) {
     <p class="cp-sum">${esc(L(c.summary, c.summary))}</p>
     <div class="row between" style="margin-top:10px">
       <div class="row" style="gap:6px">${stars(c.rating)}<b class="mono" style="font-size:12px">${c.rating}</b>
-        <span class="muted" style="font-size:11px">(${c.reviews} ${esc(ar ? "تقييم" : "reviews")})</span></div>
+        <span class="muted" style="font-size:11px">· <span class="mono">${c.reviews}</span> ${esc(ar ? "تقييم" : "reviews")}</span></div>
       <span style="font-size:10.5px;color:var(--muted)"><b class="mono">${c.students.toLocaleString("en-US")}</b> ${esc(t("students"))}</span>
     </div>
   </div>
